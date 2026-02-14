@@ -1,0 +1,14 @@
+D:\cSharp\lesson1\bin\Debug\net10.0\project.exe
+D:\cSharp\lesson1\bin\Debug\net10.0\project.deps.json
+D:\cSharp\lesson1\bin\Debug\net10.0\project.runtimeconfig.json
+D:\cSharp\lesson1\bin\Debug\net10.0\project.dll
+D:\cSharp\lesson1\bin\Debug\net10.0\project.pdb
+D:\cSharp\lesson1\obj\Debug\net10.0\project.GeneratedMSBuildEditorConfig.editorconfig
+D:\cSharp\lesson1\obj\Debug\net10.0\project.AssemblyInfoInputs.cache
+D:\cSharp\lesson1\obj\Debug\net10.0\project.AssemblyInfo.cs
+D:\cSharp\lesson1\obj\Debug\net10.0\project.csproj.CoreCompileInputs.cache
+D:\cSharp\lesson1\obj\Debug\net10.0\project.dll
+D:\cSharp\lesson1\obj\Debug\net10.0\refint\project.dll
+D:\cSharp\lesson1\obj\Debug\net10.0\project.pdb
+D:\cSharp\lesson1\obj\Debug\net10.0\project.genruntimeconfig.cache
+D:\cSharp\lesson1\obj\Debug\net10.0\ref\project.dll
