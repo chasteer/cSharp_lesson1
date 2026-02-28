@@ -1,0 +1,14 @@
+D:\cSharpProject\first\practic3\bin\Debug\net10.0\practic3.exe
+D:\cSharpProject\first\practic3\bin\Debug\net10.0\practic3.deps.json
+D:\cSharpProject\first\practic3\bin\Debug\net10.0\practic3.runtimeconfig.json
+D:\cSharpProject\first\practic3\bin\Debug\net10.0\practic3.dll
+D:\cSharpProject\first\practic3\bin\Debug\net10.0\practic3.pdb
+D:\cSharpProject\first\practic3\obj\Debug\net10.0\practic3.GeneratedMSBuildEditorConfig.editorconfig
+D:\cSharpProject\first\practic3\obj\Debug\net10.0\practic3.AssemblyInfoInputs.cache
+D:\cSharpProject\first\practic3\obj\Debug\net10.0\practic3.AssemblyInfo.cs
+D:\cSharpProject\first\practic3\obj\Debug\net10.0\practic3.csproj.CoreCompileInputs.cache
+D:\cSharpProject\first\practic3\obj\Debug\net10.0\practic3.dll
+D:\cSharpProject\first\practic3\obj\Debug\net10.0\refint\practic3.dll
+D:\cSharpProject\first\practic3\obj\Debug\net10.0\practic3.pdb
+D:\cSharpProject\first\practic3\obj\Debug\net10.0\practic3.genruntimeconfig.cache
+D:\cSharpProject\first\practic3\obj\Debug\net10.0\ref\practic3.dll
