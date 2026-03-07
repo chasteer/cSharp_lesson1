@@ -5,7 +5,7 @@ using System.Xml.Serialization;
 
 namespace practic5
 {
-    internal class Circle
+    internal class Circle : Shape
     {
         private int x, y, radius;
 
@@ -27,7 +27,14 @@ namespace practic5
             set { if (value > 0 ) radius = value; }
         }
 
-        public void Draw() {
+        public override string Color { get; set; }
+
+        public Circle(string color) : base(color)
+        {
+            Color = color;
+        }
+
+        public override void Draw() {
             Console.WriteLine($"Круг с координатами и радиусом: x = {X}; y = {Y}; Radius = {Radius}");
         }
 

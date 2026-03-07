@@ -19,9 +19,10 @@
     {
         static void Main(string[] args)
         {
-            Point point = new Point();
-            Line line = new Line();
-            Circle circle = new Circle();
+            Shape[] shapes = new Shape[3];
+            Point point = new Point("red");
+            Line line = new Line("blue");
+            Circle circle = new Circle("yellow");
 
             point.X = point.Y = 10;
             point.Draw();
@@ -48,8 +49,23 @@
             circle.Scale(15);
             circle.Draw();
 
+
+            Console.WriteLine("\n-------------------------\nВывод DrawScene\n");
+            shapes[0] = point;
+            shapes[1] = line;
+            shapes[2] = circle;
+
+            DrawScene(shapes);
+
             Console.ReadKey();
 
+        }
+
+        public static void DrawScene(Shape[] shapes) {
+            foreach (Shape shape in shapes)
+            {
+                shape.Draw();
+            }
         }
     }
 }

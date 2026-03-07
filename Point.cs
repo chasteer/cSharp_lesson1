@@ -1,10 +1,11 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.Text;
 
 namespace practic5
 {
-    internal class Point
+    internal class Point : Shape
     {
         private int x, y;
 
@@ -20,7 +21,14 @@ namespace practic5
             set { y = value; }
         }
 
-        public void Draw()
+        public override string Color { get; set; }
+
+        public Point(string color) : base (color)
+        { 
+            Color = color;
+        }
+
+        public override void Draw()
         {
             Console.WriteLine($"Точка с координатами: x = {X}; y = {Y};");
         }

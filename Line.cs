@@ -4,7 +4,7 @@ using System.Text;
 
 namespace practic5
 {
-    internal class Line
+    internal class Line : Shape
     {
         private int x1, y1, x2, y2;
 
@@ -31,7 +31,15 @@ namespace practic5
             get { return y2; }
             set { y2 = value; }
         }
-        public void Draw()
+
+        public override string Color { get; set; }
+
+        public Line(string color): base(color)
+        {
+            Color = color;
+        }
+
+        public override void Draw()
         {
             Console.WriteLine($"Линия с координатами: x1 = {X1}; y1 = {Y1}; x2 = {X2}; y2 = {Y2}");
         }
