@@ -1,0 +1,14 @@
+D:\cSharpProject\first\lab8\bin\Debug\net10.0\lab8.exe
+D:\cSharpProject\first\lab8\bin\Debug\net10.0\lab8.deps.json
+D:\cSharpProject\first\lab8\bin\Debug\net10.0\lab8.runtimeconfig.json
+D:\cSharpProject\first\lab8\bin\Debug\net10.0\lab8.dll
+D:\cSharpProject\first\lab8\bin\Debug\net10.0\lab8.pdb
+D:\cSharpProject\first\lab8\obj\Debug\net10.0\lab8.GeneratedMSBuildEditorConfig.editorconfig
+D:\cSharpProject\first\lab8\obj\Debug\net10.0\lab8.AssemblyInfoInputs.cache
+D:\cSharpProject\first\lab8\obj\Debug\net10.0\lab8.AssemblyInfo.cs
+D:\cSharpProject\first\lab8\obj\Debug\net10.0\lab8.csproj.CoreCompileInputs.cache
+D:\cSharpProject\first\lab8\obj\Debug\net10.0\lab8.dll
+D:\cSharpProject\first\lab8\obj\Debug\net10.0\refint\lab8.dll
+D:\cSharpProject\first\lab8\obj\Debug\net10.0\lab8.pdb
+D:\cSharpProject\first\lab8\obj\Debug\net10.0\lab8.genruntimeconfig.cache
+D:\cSharpProject\first\lab8\obj\Debug\net10.0\ref\lab8.dll
