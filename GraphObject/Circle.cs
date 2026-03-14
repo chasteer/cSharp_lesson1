@@ -1,4 +1,4 @@
-﻿using lab9.GraphObject;
+using lab9.GraphObject;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -6,7 +6,7 @@ using System.Xml.Serialization;
 
 namespace GraphObject
 {
-    internal class Circle : Shape, IScaleable
+    internal class Circle : Shape, IScaleable, IEquatable<Circle>
     {
         private int x, y, radius;
 
@@ -39,7 +39,7 @@ namespace GraphObject
         }
 
         public override void Draw() {
-            Console.WriteLine($"Круг с координатами и радиусом: x = {X}; y = {Y}; Radius = {Radius}");
+            Console.WriteLine($"Круг с координатами и радиусом: x = {X}; y = {Y}; Radius = {Radius}; Цвет = {Color}");
         }
 
 
@@ -60,6 +60,39 @@ namespace GraphObject
             {
                 radius = (int)(radius * scale);
             }
+        }
+
+        public bool Equals(Circle? other)
+        {
+            if (ReferenceEquals(null, other)) return false;
+            if (ReferenceEquals(this, other)) return true;
+
+            return X == other.X &&
+                   Y == other.Y &&
+                   Radius == other.Radius &&
+                   Color == other.Color;
+        }
+
+        public override bool Equals(object? obj)
+        {
+            return Equals(obj as Circle);
+        }
+
+        public override int GetHashCode()
+        {
+            return HashCode.Combine(X, Y, Radius, Color);
+        }
+
+        public static bool operator ==(Circle? left, Circle? right)
+        {
+            if (ReferenceEquals(left, right)) return true;
+            if (left is null || right is null) return false;
+            return left.Equals(right);
+        }
+
+        public static bool operator !=(Circle? left, Circle? right)
+        {
+            return !(left == right);
         }
     }
 }

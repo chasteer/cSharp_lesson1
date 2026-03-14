@@ -1,14 +1,12 @@
-﻿using GraphObject;
+using GraphObject;
 using Newtonsoft.Json;
+using System.Collections.Generic;
 namespace lab10
 {
     internal class Program
     {
 
-        //Лабораторная 10
-        //1. Использовать классы Point, Circle, Shape, Scene из пердыдущих проектов
-        //2. Сделать метод сохранения сцены в формате JSON используя библиотеку Newtonsoft.JSON
-        //3*. Сделать метод загрузки сцены из формата JSON
+       
 
         static void Main(string[] args)
         {
@@ -31,7 +29,10 @@ namespace lab10
                 }
                 shape.Draw();
             }
-
+            //Лабораторная 10
+            //1. Использовать классы Point, Circle, Shape, Scene из пердыдущих проектов
+            //2. Сделать метод сохранения сцены в формате JSON используя библиотеку Newtonsoft.JSON
+            //3*. Сделать метод загрузки сцены из формата JSON
             Console.WriteLine("Сохранение сцены в файл...");
             SaveToFile(scene, "full_scene.json");
             
@@ -41,7 +42,9 @@ namespace lab10
             Console.WriteLine("Вывод загруженной сцены:");
             loadedScene.DrawScene();
 
+            lab11();
 
+            lab12();
         }
 
         static void SaveToFile(Scene scene, string fileName = @"..\..\..\scene.json")
@@ -66,17 +69,58 @@ namespace lab10
                 {
                     TypeNameHandling = TypeNameHandling.All
                 };
-                Shape[]? shapes = JsonConvert.DeserializeObject<Shape[]>(json, settings);
+                List<Shape>? shapes = JsonConvert.DeserializeObject<List<Shape>>(json, settings);
                 if (shapes == null)
                     throw new Exception("Не удалось десериализовать массив фигур из файла.");
                 Console.WriteLine($"Сцена загружена из файла {Path.GetFullPath(fileName)}");
-                return new Scene(shapes);
+                return new Scene(shapes.ToArray());
             }
             catch (Exception ex)
             {
                 Console.WriteLine($"При чтении сцены произошла ошибка: {ex.Message}");
                 throw;
             }
+        }
+
+        //Лабораторная 11
+        //1. Переделать класс Scene из предыдущих примеров на хранения набора
+        //графических фигур в виде коллекции(List<Shape>).
+        //2. Добавить методы Add(Shape shape) и Clear() классу Scene
+        static void lab11() 
+        {
+            Console.WriteLine("\n-------------------------\n\n");
+            Circle circle = new Circle("red");
+            Line line = new Line("blue");
+            Point point = new Point("yellow");
+            Scene scene = new Scene();
+            scene.Add(line);
+            scene.Add(point);
+            scene.Add(circle);
+            Console.WriteLine("Вывод  сцены:");
+            scene.DrawScene();
+        }
+
+        //Лабораторная 12
+        //1. Правильно перегрузить операцию сравнения
+        //для класса Circle
+        //(== !=, реализовать Equals, GetHashCode)
+        static void lab12()
+        {
+            Console.WriteLine("\n-------------------------\n\n");
+            Circle a = new Circle("red") { X = 1, Y = 2, Radius = 5 };
+            Circle b = new Circle("red") { X = 1, Y = 2, Radius = 5 };
+            Circle c = new Circle("green") { X = 1, Y = 2, Radius = 5 };
+            Console.Write("Круг а :");
+            a.Draw();
+            Console.Write("Круг b :");
+            b.Draw();
+            Console.Write("Круг c :");
+            c.Draw();
+            string ab = a == b ? "Да" : "Нет";
+            string ac = a == c ? "Да" : "Нет";
+            Console.WriteLine($"Круг a равен кругу b ? {ab}");
+            Console.WriteLine($"Круг a равен кругу c ? {ac}");
+
         }
     }
 }

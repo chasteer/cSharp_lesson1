@@ -15,3 +15,4 @@ D:\cSharpProject\first\lab10\obj\Debug\net10.0\refint\lab10.dll
 D:\cSharpProject\first\lab10\obj\Debug\net10.0\lab10.pdb
 D:\cSharpProject\first\lab10\obj\Debug\net10.0\lab10.genruntimeconfig.cache
 D:\cSharpProject\first\lab10\obj\Debug\net10.0\ref\lab10.dll
+D:\cSharpProject\first\lab10\obj\Debug\net10.0\lab10.sourcelink.json
