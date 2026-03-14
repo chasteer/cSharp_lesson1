@@ -1,6 +1,7 @@
 using GraphObject;
 using Newtonsoft.Json;
 using System.Collections.Generic;
+using System.Reflection;
 namespace lab10
 {
     internal class Program
@@ -45,6 +46,8 @@ namespace lab10
             lab11();
 
             lab12();
+
+            lab13();
         }
 
         static void SaveToFile(Scene scene, string fileName = @"..\..\..\scene.json")
@@ -121,6 +124,37 @@ namespace lab10
             Console.WriteLine($"Круг a равен кругу b ? {ab}");
             Console.WriteLine($"Круг a равен кругу c ? {ac}");
 
+        }
+
+
+        //Лабораторная 13
+        //1. Добавить в класс Circle событие, которое будет возникать
+        //при изменении Radius: создать свой тип делегата(или использовать
+        //Action<Circle sender, int, int>), добавить поле типа делегат event OnRadiusChanged,
+        //сгенерировать это событие в set свойства Radius
+        //2. В программе подписаться на событие OnRadiusChanged анонимным
+        //делегатом или лямбда выражением, которые перерисуют Circle метод Draw
+        static void lab13() 
+        {
+            Console.WriteLine("\n-------------------------\n\n");
+            Circle a = new Circle("red") { X = 1, Y = 2, Radius = 5 };
+            Circle b = new Circle("red") { X = 1, Y = 2, Radius = 5 };
+            Circle c = new Circle("green") { X = 1, Y = 2, Radius = 5 };
+            Console.Write("Круг а :");
+            a.Draw();
+            Console.Write("Круг b :");
+            b.Draw();
+            Console.Write("Круг c :");
+            c.Draw();
+            // подписка на событие изменения радиуса
+            a.OnRadiusChanged += (sender, oldR, newR) =>
+            {
+                Console.WriteLine($"\nРадиус круга a изменился: {oldR} -> {newR}");
+                Console.Write("Перерисовка круга a: ");
+                sender.Draw();
+            };
+            Console.WriteLine("\nМеняем радиус круга a на 10...");
+            a.Radius = 10;
         }
     }
 }

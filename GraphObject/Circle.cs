@@ -6,9 +6,13 @@ using System.Xml.Serialization;
 
 namespace GraphObject
 {
+    internal delegate void RadiusChangedHandler(Circle sender, int oldRadius, int newRadius);
+
     internal class Circle : Shape, IScaleable, IEquatable<Circle>
     {
         private int x, y, radius;
+
+        public event RadiusChangedHandler? OnRadiusChanged;
 
         public int Y 
         {
@@ -25,7 +29,15 @@ namespace GraphObject
         public int Radius 
         {
             get { return radius; }
-            set { if (value > 0 ) radius = value; }
+            set 
+            { 
+                if (value > 0 && value != radius)
+                {
+                    int oldRadius = radius;
+                    radius = value;
+                    OnRadiusChanged?.Invoke(this, oldRadius, radius);
+                }
+            }
         }
 
         public override string Color { get; set; }
